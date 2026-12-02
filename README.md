@@ -31,7 +31,7 @@ Atualmente, estou explorando a linguagem C.
 ## 📫 Como entrar em contato comigo
 
 - Email: [mateusmoreirammp052@gmail.com](mailto:mateusmoreirammp052@gmail.com)
-- LinkedIn: [Mateus Moreira](https://www.linkedin.com/in/mateus-moreira-8a8bb1214/)
+- LinkedIn: [Mateus Moreira](https://www.linkedin.com/in/mateus-moreira-pereira/)
 
 <!--
 ## 📈 Estatísticas do GitHub
